@@ -1,3 +1,4 @@
+import setuptools
 from kivy.app import App
 from kivy_garden.matplotlib.backend_kivyagg import FigureCanvasKivyAgg
 import matplotlib.pyplot as plt

@@ -1,0 +1,76 @@
+Resolved 33 packages in 1ms
+buildozer==1.6.0
+    # via garden
+certifi==2026.5.20
+    # via requests
+charset-normalizer==3.4.7
+    # via requests
+contourpy==1.3.3
+    # via matplotlib
+cycler==0.12.1
+    # via matplotlib
+cython==0.29.37
+    # via buildozer
+docutils==0.23
+    # via kivy
+filetype==1.2.0
+    # via kivy
+fonttools==4.63.0
+    # via matplotlib
+idna==3.18
+    # via requests
+kivy==2.3.1
+    # via
+    #   garden
+    #   kivy-garden-matplotlib
+kivy-deps-angle==0.4.0 ; sys_platform == 'win32'
+    # via kivy
+kivy-deps-glew==0.3.1 ; sys_platform == 'win32'
+    # via kivy
+kivy-deps-sdl2==0.8.0 ; sys_platform == 'win32'
+    # via kivy
+kivy-garden==0.1.5
+    # via kivy
+kivy-garden-matplotlib==0.1.1.dev0
+    # via garden
+kiwisolver==1.5.0
+    # via matplotlib
+matplotlib==3.11.0
+    # via
+    #   garden
+    #   kivy-garden-matplotlib
+numpy==2.4.6
+    # via
+    #   contourpy
+    #   garden
+    #   matplotlib
+packaging==26.2
+    # via
+    #   buildozer
+    #   matplotlib
+pexpect==4.9.0
+    # via buildozer
+pillow==12.2.0
+    # via matplotlib
+ptyprocess==0.7.0
+    # via pexpect
+pygments==2.20.0
+    # via kivy
+pyparsing==3.3.2
+    # via matplotlib
+pypiwin32==223 ; sys_platform == 'win32'
+    # via kivy
+python-dateutil==2.9.0.post0
+    # via matplotlib
+pywin32==312 ; sys_platform == 'win32'
+    # via pypiwin32
+requests==2.34.2
+    # via
+    #   kivy
+    #   kivy-garden
+setuptools==82.0.1
+    # via garden
+six==1.17.0
+    # via python-dateutil
+urllib3==2.7.0
+    # via requests

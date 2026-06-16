@@ -10,4 +10,5 @@ dependencies = [
     "kivy-garden-matplotlib>=0.1.1.dev0",
     "matplotlib>=3.11.0",
     "numpy>=2.4.6",
+    "setuptools>=75.0; python_version >= '3.12'", # buildozer needs this
 ]
